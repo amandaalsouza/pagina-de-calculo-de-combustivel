@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Consumo</title>
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .container {
+            margin: auto;
+            width: 50%;
+            padding: 20px;
+        }
+
+        .input-group {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 40%;
+            padding: 10px;
+            margin-right: 10px;
+            border: 1px solid black;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            background-color: black;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: gray;
+        }
+
+        .result-group {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .result-box {
+            width: 30%;
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid black;
+            border-radius: 5px;
+            text-align: center;
+        }
+    </style>
+    <script src="app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora de Consumo de Combustível</h1>
+
+        Gasolina <hr>
+
+        <div class="input-group">
+            <input type="number" id="km1" placeholder="Km">
+            <input type="number" id="combustivel1" placeholder="Valor">
+            <button onclick="calcularConsumo('km1', 'combustivel1', 'resultadoGasolina')">Calcular</button>
+            <div class="result-box" id="resultadoGasolina">Total</div>
+        </div>
+
+        Álcool<hr>
+
+        <div class="input-group">
+            <input type="number" id="km2" placeholder="Km">
+            <input type="number" id="combustivel2" placeholder="Valor">
+            <button onclick="calcularConsumo('km2', 'combustivel2', 'resultadoAlcool')">Calcular</button>
+            <div class="result-box" id="resultadoAlcool">Total</div>
+        
+        </div>
+
+        Gás <hr>
+
+        <div class="input-group">
+            <input type="number" id="km3" placeholder="Km">
+            <input type="number" id="combustivel3" placeholder="Valor">
+            <button onclick="calcularConsumo('km3', 'combustivel3', 'resultadoGas')">Calcular</button>
+            <div class="result-box" id="resultadoGas">Total</div>
+        </div>
+
+    </div>
+</body>
+</html>
